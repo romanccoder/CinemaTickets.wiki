@@ -1,0 +1,1 @@
+The product designed to be a flexible and reliable program for tickets managament. 
